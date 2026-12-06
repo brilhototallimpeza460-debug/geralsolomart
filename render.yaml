@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: solomart-comercial
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: ADMIN_BOOTSTRAP_PASSWORD
+        value: Smoothsilk$786110
